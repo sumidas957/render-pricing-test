@@ -1,0 +1,151 @@
+services:
+- type: web
+  name: pricing-test-site-01
+  runtime: static
+  staticPublishPath: .
+  buildCommand: echo 'build'
+  pullRequestPreviewsEnabled: false
+- type: web
+  name: pricing-test-site-02
+  runtime: static
+  staticPublishPath: .
+  buildCommand: echo 'build'
+  pullRequestPreviewsEnabled: false
+- type: web
+  name: pricing-test-site-03
+  runtime: static
+  staticPublishPath: .
+  buildCommand: echo 'build'
+  pullRequestPreviewsEnabled: false
+- type: web
+  name: pricing-test-site-04
+  runtime: static
+  staticPublishPath: .
+  buildCommand: echo 'build'
+  pullRequestPreviewsEnabled: false
+- type: web
+  name: pricing-test-site-05
+  runtime: static
+  staticPublishPath: .
+  buildCommand: echo 'build'
+  pullRequestPreviewsEnabled: false
+- type: web
+  name: pricing-test-site-06
+  runtime: static
+  staticPublishPath: .
+  buildCommand: echo 'build'
+  pullRequestPreviewsEnabled: false
+- type: web
+  name: pricing-test-site-07
+  runtime: static
+  staticPublishPath: .
+  buildCommand: echo 'build'
+  pullRequestPreviewsEnabled: false
+- type: web
+  name: pricing-test-site-08
+  runtime: static
+  staticPublishPath: .
+  buildCommand: echo 'build'
+  pullRequestPreviewsEnabled: false
+- type: web
+  name: pricing-test-site-09
+  runtime: static
+  staticPublishPath: .
+  buildCommand: echo 'build'
+  pullRequestPreviewsEnabled: false
+- type: web
+  name: pricing-test-site-10
+  runtime: static
+  staticPublishPath: .
+  buildCommand: echo 'build'
+  pullRequestPreviewsEnabled: false
+- type: web
+  name: pricing-test-site-11
+  runtime: static
+  staticPublishPath: .
+  buildCommand: echo 'build'
+  pullRequestPreviewsEnabled: false
+- type: web
+  name: pricing-test-site-12
+  runtime: static
+  staticPublishPath: .
+  buildCommand: echo 'build'
+  pullRequestPreviewsEnabled: false
+- type: web
+  name: pricing-test-site-13
+  runtime: static
+  staticPublishPath: .
+  buildCommand: echo 'build'
+  pullRequestPreviewsEnabled: false
+- type: web
+  name: pricing-test-site-14
+  runtime: static
+  staticPublishPath: .
+  buildCommand: echo 'build'
+  pullRequestPreviewsEnabled: false
+- type: web
+  name: pricing-test-site-15
+  runtime: static
+  staticPublishPath: .
+  buildCommand: echo 'build'
+  pullRequestPreviewsEnabled: false
+- type: web
+  name: pricing-test-site-16
+  runtime: static
+  staticPublishPath: .
+  buildCommand: echo 'build'
+  pullRequestPreviewsEnabled: false
+- type: web
+  name: pricing-test-site-17
+  runtime: static
+  staticPublishPath: .
+  buildCommand: echo 'build'
+  pullRequestPreviewsEnabled: false
+- type: web
+  name: pricing-test-site-18
+  runtime: static
+  staticPublishPath: .
+  buildCommand: echo 'build'
+  pullRequestPreviewsEnabled: false
+- type: web
+  name: pricing-test-site-19
+  runtime: static
+  staticPublishPath: .
+  buildCommand: echo 'build'
+  pullRequestPreviewsEnabled: false
+- type: web
+  name: pricing-test-site-20
+  runtime: static
+  staticPublishPath: .
+  buildCommand: echo 'build'
+  pullRequestPreviewsEnabled: false
+- type: web
+  name: pricing-test-site-21
+  runtime: static
+  staticPublishPath: .
+  buildCommand: echo 'build'
+  pullRequestPreviewsEnabled: false
+- type: web
+  name: pricing-test-site-22
+  runtime: static
+  staticPublishPath: .
+  buildCommand: echo 'build'
+  pullRequestPreviewsEnabled: false
+- type: web
+  name: pricing-test-site-23
+  runtime: static
+  staticPublishPath: .
+  buildCommand: echo 'build'
+  pullRequestPreviewsEnabled: false
+- type: web
+  name: pricing-test-site-24
+  runtime: static
+  staticPublishPath: .
+  buildCommand: echo 'build'
+  pullRequestPreviewsEnabled: false
+- type: web
+  name: pricing-test-site-25
+  runtime: static
+  staticPublishPath: .
+  buildCommand: echo 'build'
+  pullRequestPreviewsEnabled: false
